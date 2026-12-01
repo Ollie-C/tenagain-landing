@@ -324,7 +324,7 @@ html::after {
     height: 2.5rem;
   }
   .landing-nav__brand-name {
-    font-size: 1.65rem;
+    display: none;
   }
   .landing-nav__actions {
     grid-column: 2;

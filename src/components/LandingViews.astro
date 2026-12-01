@@ -162,11 +162,11 @@ import { APP_URL } from '../config';
 <style>
 [hidden]{display:none!important}
 .view-bricks{position:fixed;inset:0;z-index:25;display:grid;grid-template-rows:repeat(8,1fr);pointer-events:none}
-.view-navigation{position:fixed;top:0;height:6rem;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 12rem);z-index:60;display:flex;align-items:stretch;gap:4px;padding:0;border:0;background:linear-gradient(90deg,#050505b8,#050505cc 8%,#050505cc 92%,#050505b8);color:#fff;backdrop-filter:blur(10px)}
-.view-entry{height:100%;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:4px 8px;border:0;border-radius:0;background:transparent;color:#fff;font-family:var(--font-sans);font-size:1rem;font-weight:650;line-height:1.1;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap;box-shadow:none;cursor:pointer;transition:transform 220ms var(--ease-soft)}
-.view-entry:hover,.view-entry[aria-pressed=true]{color:#fff;background:transparent;font-weight:850;transform:scale(1.04);box-shadow:none}
+.view-navigation{position:fixed;top:0;height:auto;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 12rem);z-index:60;display:flex;align-items:center;gap:4px;padding:18px .75rem 6px;border:0;border-radius:0 0 var(--radius-sm) var(--radius-sm);background:linear-gradient(90deg,#050505b8,#050505cc 8%,#050505cc 92%,#050505b8);color:#fff;backdrop-filter:blur(10px)}
+.view-entry{display:inline-flex;align-items:center;justify-content:center;min-height:0;padding:.35rem 1px;border:0;border-radius:0;background:transparent;color:#fff;font-family:var(--font-sans);font-size:.82rem;font-weight:650;line-height:1.1;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:none;cursor:pointer;transition:transform 220ms var(--ease-soft)}
+.view-entry:hover,.view-entry[aria-pressed=true]{color:#fff;background:transparent;font-weight:850;box-shadow:none}
 .view-entry:focus-visible{outline:2px solid #fff;outline-offset:4px}
-@media(max-width:639px){.view-entry{min-height:36px;padding:.5rem;border:1px solid #fff;border-top:0;border-radius:var(--radius-sm);font-size:.75rem;letter-spacing:.1em}.view-entry[aria-pressed=true]{background:#fff;color:#050505;box-shadow:2px 2px 0 #fff;transform:none}}
+
 .competition-link{font-size:13px;line-height:1.5;color:#bbb;margin:12px 0 16px}
 .view-arrow{display:none;align-items:center;justify-content:center;width:28px;height:32px;padding:6px;border:0;box-shadow:none;background:transparent;color:#ccc;cursor:pointer;border-radius:0}
 .view-arrow--prev{order:0}.view-arrow--next{order:2}
@@ -183,6 +183,6 @@ import { APP_URL } from '../config';
 
 :global(body){background:#0a0a0a}
 :global(body[data-landing-view=monthly]::before),:global(body[data-landing-view=monthly]::after),:global(body[data-landing-view=monthly] .landing-nav::after){display:none}
-@media(max-width:639px){.view-navigation{top:0;height:4.75rem;left:calc(50% + .75rem)}.monthly-stage{padding-block:7.5rem 2rem}}
+@media(max-width:639px){.view-navigation{top:0;height:auto;left:50%}.monthly-stage{padding-block:7.5rem 2rem}}
 @media(max-width:760px){.welcome{padding:44px 32px 28px;grid-template-columns:1fr;gap:24px}.welcome-cycle{font-size:52px}}
 </style>
