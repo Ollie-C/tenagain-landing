@@ -1,2 +1,8 @@
+/*
+  Strict-Transport-Security: max-age=2592000
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()
+
 /api/release
   Cache-Control: no-store
